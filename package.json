@@ -1,0 +1,51 @@
+{
+  "name": "smart-file-organizer",
+  "version": "1.0.0",
+  "description": "Intelligent file management system with AI-powered classification and automation",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "setup": "tsx src/setup.ts",
+    "db:migrate": "tsx src/database/migrate.ts",
+    "test": "vitest"
+  },
+  "keywords": [
+    "file-organizer",
+    "ai",
+    "automation",
+    "machine-learning"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "chokidar": "^3.5.3",
+    "axios": "^1.6.2",
+    "sql.js": "^1.10.3",
+    "file-type": "^18.7.0",
+    "pdf-parse": "^1.1.1",
+    "tesseract.js": "^5.0.4",
+    "mime-types": "^2.1.35",
+    "sharp": "^0.33.1",
+    "date-fns": "^3.0.6",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/pdf-parse": "^1.1.4",
+    "@types/mime-types": "^2.1.4",
+    "@types/uuid": "^9.0.7",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0",
+    "vitest": "^1.1.0"
+  }
+}
